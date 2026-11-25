@@ -11,6 +11,7 @@ B2B is intended to be useful without PinMarket marketplace membership. Its accou
 - [Fincas source-code audit](research/repository-audits/fincas.md)
 - [DepotLedger implementation audit](research/repository-audits/depotledger.md)
 - [Legacy Django-ERP assessment](research/repository-audits/django-erp.md)
+- [Django Ledger accounting-engine audit](research/repository-audits/django-ledger.md)
 - [Preliminary comparative analysis](research/comparative-analysis.md)
 
 ## Research principles
