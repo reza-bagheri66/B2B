@@ -8,6 +8,7 @@
 The candidates do not provide one complete, ready-made foundation for PinMarket B2B.
 
 - **Fincas** is currently the strongest implemented Django ERP/accounting reference. It has real accounting, purchasing, orders, pricing, warehouse balances, fulfillment, APIs and plugins. Its one-company-per-instance model, application-level journal balance enforcement, unproven posted-entry immutability, and lack of a clearly identified append-only inventory movement ledger are important limitations.
+- **Django Ledger** is the strongest specialized accounting engine inspected so far. It provides entity/ledger/journal/transaction structure, debit-credit verification, posting/locking and financial statements. Its GPL-3.0-or-later license is a major code-reuse constraint, and it is not a complete warehouse engine.
 - **DepotLedger** has the strongest explicit inventory lifecycle design among the candidates inspected. However, the implementation is still a small catalogue foundation; its inventory, reservation, purchasing, sales and fulfillment modules are not present in the inspected source tree. Treat it as a design reference, not as a completed inventory engine.
 - **zhuinfo/Django-ERP** is a historical ERP example, but its Python 2.7 / Django 1.8-era code, old APIs and missing declared license make it unsuitable for reuse.
 - **Spree** is not Django and is not an accounting/inventory ERP. Its B2B commerce concepts are useful as a separate reference.
@@ -19,6 +20,7 @@ The candidates do not provide one complete, ready-made foundation for PinMarket 
 | Project | What exists in code | Best research value | Main limitation | Current disposition |
 |---|---|---|---|---|
 | Fincas | Broad Django ERP with GL, purchasing, sales, inventory balances, APIs and storefront | Accounting boundaries, document posting, pricing, APIs, plugins | Beta; one company per instance; GL integrity and stock movement audit need deeper proof | Continue deep audit |
+| Django Ledger | Dedicated Django accounting package with entities, ledgers, journals, transactions, statements and inventory-linked items | Double-entry accounting and financial reporting | GPL-3.0-or-later; not a full multi-warehouse stock ledger | Accounting reference only pending license review |
 | DepotLedger | Django/DRF catalogue app; React shell; extensive architecture docs | Inventory domain invariants, movement-ledger lifecycle, reservation/dispatch design | Planned core inventory and commerce apps are not implemented in inspected tree | Revisit as code matures |
 | zhuinfo/Django-ERP | Legacy admin-centric ERP modules for inventory, purchase, sale, organization and workflow | Historical domain vocabulary and workflow patterns | Python 2.7 / Django 1.8 era, old code style, no declared license | Historical study only |
 | Spree | Large Ruby headless commerce platform | B2B pricing, customer groups, companies/locations, catalogs, channels, approved-buyer storefronts | Not Django; commerce rather than full GL/inventory ERP | Feature reference |
@@ -75,12 +77,13 @@ These are commerce concepts. They do not replace the accounting, inventory valua
 
 ## 4. Current provisional ranking by research use
 
-1. **Fincas:** first choice for implemented Django accounting/ERP patterns.
-2. **DepotLedger:** first choice for inventory-domain design documents; revisit source implementation after core milestones.
-3. **Spree:** first choice for B2B commerce feature research.
-4. **zhuinfo/Django-ERP:** historical vocabulary only.
-5. **Roko2021/POS:** no source implementation to audit at present.
-6. **AlphaPK:** unresolved.
+1. **Django Ledger:** first choice for specialized double-entry accounting concepts; no code reuse before GPL review.
+2. **Fincas:** first choice for integrated, implemented Django ERP patterns and accounting-to-operations posting.
+3. **DepotLedger:** first choice for inventory-domain design documents; revisit source implementation after core milestones.
+4. **Spree:** first choice for B2B commerce feature research.
+5. **zhuinfo/Django-ERP:** historical vocabulary only.
+6. **Roko2021/POS:** no source implementation to audit at present.
+7. **AlphaPK:** unresolved.
 
 This ranking is about research value, not a recommendation to adopt any candidate as the B2B codebase.
 
