@@ -4,21 +4,26 @@ A standalone, modular wholesale sales and commercial-management product for whol
 
 B2B must work independently of PinMarket. It owns the wholesale commercial lifecycle—customer relationships, assortments, pricing, offers, sales packages, quotes, orders and fulfillment coordination. Accounting and inventory/warehouse management are separate products and remain authoritative for their respective domains. PinMarket is an optional marketplace/channel integration.
 
-## Product boundaries
+## Product and planning documents
 
-- **B2B:** wholesale commercial operations and buyer/seller experiences.
-- **Separate accounting product:** general ledger, journals, receivables/payables, payment allocation, cash/bank and financial reporting.
-- **Separate inventory/warehouse product:** physical stock, stock movements, reservations, warehouse execution and inventory valuation.
-- **Optional PinMarket adapter:** marketplace publication, marketplace-originated orders and channel synchronization.
+- [Product vision](PRODUCT_VISION.md)
+- [Product scope and ownership boundaries](PRODUCT_SCOPE.md)
+- [Capability map](CAPABILITIES.md)
+- [Architecture principles](ARCHITECTURE_PRINCIPLES.md)
+- [Domain glossary](DOMAIN_GLOSSARY.md)
+- [Roadmap — living document](ROADMAP.md)
+- [Open questions and decision register](OPEN_QUESTIONS.md)
 
-See [DEC-003 — Wholesale product scope and system boundaries](decisions/DEC-003-wholesale-product-scope-and-boundaries.md) and the [initial target architecture charter](architecture/target-product-boundaries.md).
+## Architecture documents
 
-## Current work
+- [DEC-003 — Wholesale product scope and system boundaries](decisions/DEC-003-wholesale-product-scope-and-boundaries.md)
+- [Initial target product boundaries and architecture charter](architecture/target-product-boundaries.md)
+- [Commercial engine: pricing, offers and sales packages](architecture/commercial-engine-pricing-offers-bundles.md)
+
+## Research and evidence
 
 - [DEC-001 — Product direction and source-code audit method](decisions/DEC-001-b2b-source-code-audit.md)
 - [DEC-002 — B2B-only research scope and architecture-pattern method](decisions/DEC-002-b2b-research-scope-and-method.md)
-- [DEC-003 — Wholesale product scope and system boundaries](decisions/DEC-003-wholesale-product-scope-and-boundaries.md)
-- [Initial target product boundaries and architecture charter](architecture/target-product-boundaries.md)
 - [Candidate project verification](research/candidate-projects.md)
 - [Fincas source-code audit](research/repository-audits/fincas.md)
 - [DepotLedger implementation audit](research/repository-audits/depotledger.md)
@@ -37,3 +42,10 @@ See [DEC-003 — Wholesale product scope and system boundaries](decisions/DEC-00
 6. This architecture-research phase is static inspection and design only; candidate test suites are not executed.
 7. Do not copy third-party code without a license and compatibility review.
 8. Prefer a modular monolith with strict domain boundaries until there is evidence to justify service extraction.
+
+## Document governance
+
+- Root-level product documents are the current navigation and planning index.
+- `ROADMAP.md`, `CAPABILITIES.md`, `OPEN_QUESTIONS.md` and `DOMAIN_GLOSSARY.md` are living documents.
+- Detailed domain decisions belong in `decisions/`; detailed designs belong in `architecture/`.
+- Documenting a capability does not mean it is implemented or verified.
