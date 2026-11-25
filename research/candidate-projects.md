@@ -44,6 +44,9 @@ The exact repository selected for this audit is [Logos-Flux/fincas](https://gith
 
 ### DepotLedger — Temples-Dev/depotledger
 
+- Initial source audit: [repository-audits/depotledger.md](repository-audits/depotledger.md)
+- Implementation status at inspected commit: only `backend/apps/catalogue` exists; the planned inventory, procurement, sales and fulfillment apps are not yet present in the source tree.
+- Treat architecture documents as design intent, not proof of implemented behavior.
 - Default branch: `main`
 - Inspected latest commit: `afbf09eca23be2ed7aa30cb491cfae0cbd356beb`
 - Latest commit timestamp returned by GitHub: 2026-10-14T09:29:34Z
