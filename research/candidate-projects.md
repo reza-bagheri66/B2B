@@ -3,7 +3,7 @@
 **Research date:** 2026-11-25  
 **Purpose:** Establish exact repository identities before source-code audits.
 
-Names previously mentioned are treated as leads, not verified facts. A candidate is only approved for audit when the repository identity is sufficiently clear.
+Names previously mentioned are treated as leads, not verified facts. A candidate is only approved for architecture research when the repository identity is sufficiently clear. Per DEC-002, this phase is static source/document inspection only; candidate test suites are not executed.
 
 ## Verified or provisionally identified candidates
 
@@ -118,3 +118,18 @@ The inspected README describes B2B features including customer groups, companies
 ## Evidence limitation
 
 This inventory is based on GitHub repository metadata, repository trees, README/configuration files, and selected source files. It is not a claim that every candidate has been cloned, installed, or executed locally.
+
+
+## Research interpretation
+
+Do not label the verified candidates simply as weak or strong. They are heterogeneous references with different domain coverage:
+
+- Fincas: integrated Django ERP and accounting-to-operations patterns; beta and one-company-per-instance limitations must remain visible.
+- Django Ledger: specialist double-entry accounting patterns; GPL-3.0-or-later makes code reuse a separate legal decision.
+- DepotLedger: inventory architecture/design reference; distinguish planned modules from the limited implementation found at the inspected commit.
+- Spree: B2B commerce workflow reference only.
+- zhuinfo/Django-ERP: historical reference only.
+- Roko2021/POS: README-only at inspected ref, not a substantiated implementation candidate.
+- AlphaPK: unresolved identity; exclude until an exact repository is supplied or verified.
+
+The goal is to extract suitable domain patterns and combine them into an independent, coherent B2B architecture. See [DEC-002](../decisions/DEC-002-b2b-research-scope-and-method.md).
