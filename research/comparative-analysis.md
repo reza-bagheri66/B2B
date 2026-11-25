@@ -75,30 +75,32 @@ Spree's README identifies useful B2B commerce primitives to investigate:
 
 These are commerce concepts. They do not replace the accounting, inventory valuation, purchasing or warehouse lifecycle required by B2B.
 
-## 4. Current provisional ranking by research use
+## 4. Domain-specific research roles (not an overall project ranking)
 
-1. **Django Ledger:** first choice for specialized double-entry accounting concepts; no code reuse before GPL review.
-2. **Fincas:** first choice for integrated, implemented Django ERP patterns and accounting-to-operations posting.
-3. **DepotLedger:** first choice for inventory-domain design documents; revisit source implementation after core milestones.
-4. **Spree:** first choice for B2B commerce feature research.
-5. **zhuinfo/Django-ERP:** historical vocabulary only.
-6. **Roko2021/POS:** no source implementation to audit at present.
-7. **AlphaPK:** unresolved.
+These projects solve different parts of the problem and should not be described as direct substitutes:
 
-This ranking is about research value, not a recommendation to adopt any candidate as the B2B codebase.
+- **Accounting design and posting lifecycle:** Django Ledger (specialist accounting engine; GPL-3.0-or-later code-reuse constraint) and Fincas (integrated ERP implementation).
+- **Accounting-to-operations integration:** Fincas.
+- **Inventory lifecycle and warehouse invariants:** DepotLedger's design documents; its inspected source is not yet a complete inventory implementation.
+- **Wholesale commerce workflows:** Spree feature reference; not an accounting or warehouse engine.
+- **Historical domain vocabulary:** zhuinfo/Django-ERP.
+- **Not presently useful as a source-code reference:** Roko2021/POS (README-only at inspected ref).
+- **Unresolved identity:** AlphaPK.
+
+**Interpretation:** Fincas, Django Ledger, and DepotLedger are not simply “weak projects.” Each has a different scope and a different gap relative to the complete B2B product. The research task is to extract the strongest applicable patterns, then design a coherent system of our own.
 
 ## 5. Evidence limitations
 
 - All reviews recorded so far are static remote source/document inspections.
-- No candidate test suite has been executed in this audit.
-- No runtime, deployment, concurrency or penetration tests have been performed.
+- Per DEC-002, candidate test suites will not be executed during this architecture-research phase.
+- Runtime, deployment, concurrency and penetration behavior are outside the current evidence scope.
 - Feature claims in READMEs are not treated as proof of complete implementation.
 - Candidate scores are provisional and may change after deeper code review.
 
 ## 6. Next work
 
-1. Complete Fincas deep audit: posted-entry immutability, all journal write paths, inventory adjustments/shipments/returns, valuation, UOM and wholesale pricing.
-2. Keep DepotLedger on a revisit list and compare future code against its documented invariants.
+1. Continue static architecture inspection of Fincas and Django Ledger: posting lifecycle, reversals, source documents, period close, inventory accounting and domain boundaries.
+2. Extract DepotLedger's documented inventory invariants into a requirements/pattern checklist, clearly marking those not yet implemented in its source.
 3. Extract Spree's B2B commerce workflows into a requirements checklist, without adopting its Ruby architecture.
-4. Search for additional actively maintained Django accounting and inventory projects with explicit licenses.
-5. Convert the strongest verified lessons into B2B architecture decisions only after cross-project comparison.
+4. Search for additional actively maintained and clearly licensed projects specialized in warehouse/inventory and wholesale commerce.
+5. Produce domain-specific pattern catalogs and then draft B2B's target architecture.
