@@ -59,6 +59,8 @@ The exact repository selected for this audit is [Logos-Flux/fincas](https://gith
 
 ### Django-ERP — zhuinfo/Django-ERP
 
+- Initial assessment: [repository-audits/django-erp.md](repository-audits/django-erp.md)
+- Treat as historical study only; Python 2.7 / Django 1.8-era code, latest inspected commit in 2017, and no declared license.
 - Default branch: `master`
 - Inspected latest commit: `3e24e73b236552744288c3ae672ade37528f36c3`
 - Latest commit timestamp returned by GitHub: 2017-05-02T01:38:47Z
