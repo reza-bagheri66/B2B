@@ -14,7 +14,7 @@ A standalone, modular wholesale sales platform with differentiated commercial te
 |---|---|---|---|
 | 0 | Product identity, scope and system boundaries | In progress / baseline recorded | Product boundaries and exclusions accepted |
 | 1 | Wholesale domain discovery and capability map | In progress | Critical workflows, actors, rules and exceptions documented |
-| 2 | Commercial engine: catalog, pricing, offers and bundles | Planned | Deterministic rule model and complete scenarios approved |
+| 2 | Commercial engine: catalog, pricing, offers and bundles | In progress — initial domain draft | Deterministic rule model and complete scenarios approved |
 | 3 | Quote, order and buyer experience | Planned | Quote-to-order lifecycle and buyer journeys specified |
 | 4 | External product contracts | Planned | Accounting, inventory and PinMarket contracts and failure modes specified |
 | 5 | Modular target architecture and data ownership | Planned | Bounded contexts, interfaces, tenancy and identity decisions approved |
@@ -151,7 +151,7 @@ The exact MVP is not frozen.
 
 ## Change log
 
-- **2026-11-25:** Initial roadmap created from DEC-003 and the first target product-boundary charter.
+- **2026-11-25:** Initial roadmap created from DEC-003 and the first target product-boundary charter.\n- **2026-11-25:** Added the commercial-engine domain draft; Phase 2 moved to in progress. The draft is not yet a validated or approved pricing policy.
 - Future updates must summarize what changed, why, and which decisions/documents were affected.
 
 ## Roadmap governance
