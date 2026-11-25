@@ -96,6 +96,16 @@ The exact repository selected for this audit is [Logos-Flux/fincas](https://gith
 - Large, actively updated commerce platform.
 - Not a Django ERP/accounting candidate; use only to study commerce/B2B workflows where relevant.
 
+### Roko2021/POS — source verification update
+
+- The recursive tree at the inspected `main` ref contains only `README.md` (2,044 bytes).
+- The README claims inventory, purchase, sales, manufacturing and account-management features, but no application source code was present in the inspected tree.
+- No license is declared. Treat the README as an idea list only; do not score its claimed features as implemented.
+
+### Spree — commerce feature reference
+
+The inspected README describes B2B features including customer groups, companies with locations and contacts, volume-tier price lists, catalogs/assortments by segment, approved-buyer storefronts, and channels with separate catalogs/pricing/order attribution. Spree is Ruby, not Django, and is not a general-ledger/accounting engine. Use it for commerce requirements only.
+
 ## Next audit order
 
 1. Complete Fincas accounting, inventory, security and integration review.
