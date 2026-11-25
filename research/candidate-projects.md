@@ -15,6 +15,16 @@ Names previously mentioned are treated as leads, not verified facts. A candidate
 | POS | [Roko2021/POS](https://github.com/Roko2021/POS) | Exact repository exists, but repository size is only 2 KB and no license is declared. | None detected | Low-priority prototype inspection |
 | Spree Commerce | [spree/spree](https://github.com/spree/spree) | Confirmed. Large Ruby commerce platform, not Django. | BSD-3-Clause | B2B commerce workflow reference only |
 
+### Django Ledger — arrobalytics/django-ledger
+
+- Repository: https://github.com/arrobalytics/django-ledger
+- Initial source audit: [repository-audits/django-ledger.md](repository-audits/django-ledger.md)
+- Inspected commit: `3aebeef8fc74e08446dbdebe54aaa1df3f03c1b7` (2026-11-24)
+- Python >=3.11; Django >=4.2; version 0.9.2.3.
+- License: GPL-3.0-or-later; architectural research only until legal review approves any proposed reuse.
+- Primary value: double-entry accounting engine, entity/ledger/journal/transaction hierarchy, posting/locking and financial reports.
+- Not established as a complete multi-warehouse stock movement or FIFO engine.
+
 ## Unresolved candidate
 
 ### AlphaPK
