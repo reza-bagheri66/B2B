@@ -9,6 +9,9 @@ B2B is intended to be useful without PinMarket marketplace membership. Its accou
 - [DEC-001 — Product direction and source-code audit method](decisions/DEC-001-b2b-source-code-audit.md)
 - [Candidate project verification](research/candidate-projects.md)
 - [Fincas source-code audit](research/repository-audits/fincas.md)
+- [DepotLedger implementation audit](research/repository-audits/depotledger.md)
+- [Legacy Django-ERP assessment](research/repository-audits/django-erp.md)
+- [Preliminary comparative analysis](research/comparative-analysis.md)
 
 ## Research principles
 
